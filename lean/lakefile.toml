@@ -1,0 +1,10 @@
+name = "quantperp-model"
+version = "0.1.0"
+defaultTargets = ["Quantperp"]
+
+[[lean_lib]]
+name = "Quantperp"
+
+[[lean_exe]]
+name = "check"
+root = "Check"

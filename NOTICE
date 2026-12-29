@@ -1,0 +1,14 @@
+Quantperp risk engine
+Copyright 2026 Quantperp contributors
+
+This distribution adapts the Rust arithmetic in crates/math and the Lean
+model in lean from Quantperp revision
+f77295b1e5c6963715db250e1b8ba4d907f34caa.
+
+Design references for margin and liquidation rules
+Hyperliquid, Liquidations
+https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations
+Drift Labs, Protocol v2 margin calculations
+https://github.com/drift-labs/protocol-v2/blob/master/programs/drift/src/math/margin.rs
+
+These references are for comparison. Quantperp implements its own rules.
